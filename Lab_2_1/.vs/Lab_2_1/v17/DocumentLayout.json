@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CMOOP\\Lab_2\\Lab_2_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06ABE57E-6CCF-4534-ADED-E25E101B9C29}|Lab_2_1.csproj|d:\\cmoop\\lab_2\\lab_2_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06ABE57E-6CCF-4534-ADED-E25E101B9C29}|Lab_2_1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06ABE57E-6CCF-4534-ADED-E25E101B9C29}|Lab_2_1.csproj|d:\\cmoop\\lab_2\\lab_2_1\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06ABE57E-6CCF-4534-ADED-E25E101B9C29}|Lab_2_1.csproj|solutionrelative:record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06ABE57E-6CCF-4534-ADED-E25E101B9C29}|Lab_2_1.csproj|d:\\cmoop\\lab_2\\lab_2_1\\recordbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06ABE57E-6CCF-4534-ADED-E25E101B9C29}|Lab_2_1.csproj|solutionrelative:recordbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CMOOP\\Lab_2\\Lab_2_1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CMOOP\\Lab_2\\Lab_2_1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T07:00:58.989Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RecordBase.cs",
+              "DocumentMoniker": "D:\\CMOOP\\Lab_2\\Lab_2_1\\RecordBase.cs",
+              "RelativeDocumentMoniker": "RecordBase.cs",
+              "ToolTip": "D:\\CMOOP\\Lab_2\\Lab_2_1\\RecordBase.cs",
+              "RelativeToolTip": "RecordBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T08:00:17.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Record.cs",
+              "DocumentMoniker": "D:\\CMOOP\\Lab_2\\Lab_2_1\\Record.cs",
+              "RelativeDocumentMoniker": "Record.cs",
+              "ToolTip": "D:\\CMOOP\\Lab_2\\Lab_2_1\\Record.cs",
+              "RelativeToolTip": "Record.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T08:00:15.252Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

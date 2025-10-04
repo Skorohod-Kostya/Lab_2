@@ -1,0 +1,14 @@
+D:\CMOOP\Lab_2\Lab_2_2\bin\Debug\net8.0\Lab_2_2.exe
+D:\CMOOP\Lab_2\Lab_2_2\bin\Debug\net8.0\Lab_2_2.deps.json
+D:\CMOOP\Lab_2\Lab_2_2\bin\Debug\net8.0\Lab_2_2.runtimeconfig.json
+D:\CMOOP\Lab_2\Lab_2_2\bin\Debug\net8.0\Lab_2_2.dll
+D:\CMOOP\Lab_2\Lab_2_2\bin\Debug\net8.0\Lab_2_2.pdb
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\Lab_2_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\Lab_2_2.AssemblyInfoInputs.cache
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\Lab_2_2.AssemblyInfo.cs
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\Lab_2_2.csproj.CoreCompileInputs.cache
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\Lab_2_2.dll
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\refint\Lab_2_2.dll
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\Lab_2_2.pdb
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\Lab_2_2.genruntimeconfig.cache
+D:\CMOOP\Lab_2\Lab_2_2\obj\Debug\net8.0\ref\Lab_2_2.dll
